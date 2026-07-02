@@ -6,7 +6,7 @@
   "author": "AzzyBunn",
   "contact": "",
   "homepage": "",
-  "description": "",
+  "description": "Adds rubber as a new resource from trees.",
   "dependencies": [
     "base >= 2.1.8",
     "? Krastorio2"
