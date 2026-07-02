@@ -54,5 +54,26 @@ data:extend({
 		results = {
 			{ type = "item", name = "rubber", amount = 1 }
 		}
+	},
+	{
+		type = "recipe",
+		name = "synthetic-rubber",
+		energy_required = 1.6,
+		categories = {"chemistry"},
+		enabled = false,
+		auto_recycle = false,
+		main_product = "rubber",
+		icons = {
+			{icon = "__delta-rubber__/graphics/rubber.png", scale = 0.6, shift = {0, 6}},
+			{icon = "__base__/graphics/icons/fluid/heavy-oil.png", scale = 0.4, shift = {-6, -8}},
+		},
+		ingredients = {
+			{ type = "fluid", name = "heavy-oil", amount = 10 }
+		},
+		results = {
+			{ type = "item", name = "rubber", amount = 2 }
+		}
 	}
 })
+
+table.insert(data.raw.technology["advanced-oil-processing"].effects, { type = "unlock-recipe", recipe = "synthetic-rubber"})
