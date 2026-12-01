@@ -6,7 +6,7 @@ data:extend({
 		icon = "__delta-rubber__/graphics/resin.png",
 		auto_recycle = false,
 		fuel_value = "1MJ",
-		fuel_category = "chemical",
+		fuel_categories = {"chemical"},
 		stack_size = 50,
 		subgroup = "raw-resource",
 		order = "g-a",
@@ -34,6 +34,7 @@ data:extend({
 		categories = {"crafting"},
 		auto_recycle = false,
 		main_product = "resin",
+		allow_productivity = true,
 		ingredients = {
 			{ type = "item", name = "wood", amount = 1 }
 		},
@@ -48,6 +49,7 @@ data:extend({
 		categories = {"smelting"},
 		auto_recycle = false,
 		main_product = "rubber",
+		allow_productivity = true,
 		ingredients = {
 			{ type = "item", name = "resin", amount = 1 }
 		},
@@ -63,6 +65,8 @@ data:extend({
 		enabled = false,
 		auto_recycle = false,
 		main_product = "rubber",
+		allow_decomposition = false,
+		allow_productivity = true,
 		icons = {
 			{icon = "__delta-rubber__/graphics/rubber.png", scale = 0.6, shift = {0, 6}},
 			{icon = "__base__/graphics/icons/fluid/heavy-oil.png", scale = 0.4, shift = {-6, -8}},

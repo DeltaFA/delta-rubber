@@ -13,7 +13,7 @@ table.insert(
 	{ type = "item", name = "rubber", amount = 30 }
 )
 
-if mods["Krastorio2"] then 
+if mods["Krastorio2"] then
 	table.insert(
 		data.raw.recipe["kr-inserter-parts"].ingredients,
 		{ type = "item", name = "rubber", amount = 1 }

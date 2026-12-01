@@ -5,31 +5,31 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "factoriomod",
+            "type": "factorio",
             "request": "launch",
             "name": "Factorio Mod Debug"
         },
         {
-            "type": "factoriomod",
+            "type": "factorio",
             "request": "launch",
             "name": "Factorio Mod Debug (Settings & Data)",
             "hookSettings": true,
             "hookData": true
         },
         {
-            "type": "factoriomod",
+            "type": "factorio",
             "request": "launch",
             "name": "Factorio Mod Debug (Profile)",
             "hookMode": "profile"
         },
         {
-            "type": "factoriomod",
+            "type": "factorio",
             "request": "launch",
             "name": "Factorio Mod Debug (With building)",
             "preLaunchTask": "build-mod"
         },
         {
-            "type": "factoriomod",
+            "type": "factorio",
             "request": "launch",
             "name": "Factorio Mod Debug (Settings & Data with building)",
             "preLaunchTask": "build-mod",
@@ -37,7 +37,7 @@
             "hookData": true
         },
         {
-            "type": "factoriomod",
+            "type": "factorio",
             "request": "launch",
             "name": "Factorio Mod Debug (Profile with building)",
             "preLaunchTask": "build-mod",
